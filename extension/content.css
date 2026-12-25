@@ -1,0 +1,114 @@
+/* content.css */
+#scamlens-popup {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 360px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 10px 35px rgba(0,0,0,.25);
+    z-index: 999999999;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow: hidden;
+    animation: slSlideUp .35s ease;
+}
+
+.sl-header {
+    color: white;
+    padding: 16px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.sl-body {
+    padding: 18px;
+}
+
+.sl-spinner {
+    width: 50px;
+    height: 50px;
+    margin: 20px auto;
+    border: 5px solid #ddd;
+    border-top: 5px solid #2563eb;
+    border-radius: 50%;
+    animation: slSpin .8s linear infinite;
+}
+
+.risk-bar {
+    width: 100%;
+    height: 10px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.risk-fill {
+    height: 100%;
+    transition: width .8s ease;
+}
+
+.risk-score {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 5px 0 20px;
+}
+
+.section {
+    margin-top: 15px;
+}
+
+.section strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.section p {
+    margin: 0;
+    color: #666;
+    line-height: 1.5;
+}
+
+.button-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.primary-btn {
+    flex: 1;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.primary-btn:hover { background: #1d4ed8; }
+
+.secondary-btn {
+    flex: 1;
+    background: #f3f4f6;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: black;
+}
+
+.secondary-btn:hover { background: #e5e7eb; }
+
+@keyframes slSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes slSlideUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
